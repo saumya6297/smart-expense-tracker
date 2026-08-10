@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 360px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+/* password box */
+.pass-box {
+  position: relative;
+}
+
+.pass-box span {
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  cursor: pointer;
+}
+
+/* row */
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+/* button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* signup text */
+.bottom-text {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.bottom-text a {
+  color: #764ba2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.password-box {
+  width: 350px;
+  margin: 25px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.password-box h3 {
+  text-align: center;
+  margin: 0;
+}
+
+.password-box input {
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  padding: 0 15px;
+  font-size: 16px;
+  outline: none;
+}
+
+.password-box button {
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  background: #00d68f;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
